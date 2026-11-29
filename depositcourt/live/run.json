@@ -1,0 +1,1517 @@
+{
+ "network": "studionet (chain 61999, https://studio.genlayer.com/api)",
+ "steps": [
+  {
+   "step": "#1 open_tenancy (2 GEN deposit, lease ended 2026-11-28)",
+   "tx": "0xffa5ba21453224f01c2cec6dd395c9f53850671ce9d419f9cb56c548be5194fa",
+   "sent_at": "2026-11-29T21:37:06Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#1 fund_deposit (tenant locks 2 GEN)",
+   "tx": "0x96cb181ba5849a3cbdcf79c3b504fe4f12015333822ef6c94aec1ea61f6ae1a1",
+   "sent_at": "2026-11-29T21:37:18Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#2 open_tenancy (2 GEN deposit, lease ended 2026-11-28)",
+   "tx": "0x970f6f24464804c22b60ec122ae36bd0236f43ec4caa68193c0525ab51ce913a",
+   "sent_at": "2026-11-29T21:37:30Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#2 fund_deposit (tenant locks 2 GEN)",
+   "tx": "0xd2a8b1cbdf0b6c4a11bfca7a490c39cef05d7373cad6b2b8176bbc47131f84f2",
+   "sent_at": "2026-11-29T21:37:41Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#3 open_tenancy (2 GEN deposit, lease ended 2026-11-20)",
+   "tx": "0x56d7a01548faad43db4d990680d757423d2745f3774f4950d812f387692dba56",
+   "sent_at": "2026-11-29T21:37:52Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#3 fund_deposit (tenant locks 2 GEN)",
+   "tx": "0xa95b1d12a89b553be70609890ed929a51562b351d2480c79c29594201759898b",
+   "sent_at": "2026-11-29T21:38:03Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "agree",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#1 file_claims (door 0.5, oven 0.25, countertop 0.5 GEN)",
+   "tx": "0x8eaaf80c3528dfcf0f42ef254c61f52939919f15615db3de192fb2dc5015c3e0",
+   "sent_at": "2026-11-29T21:38:14Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#1 answer_claims (accept door; dispute oven + countertop)",
+   "tx": "0x44dfd2ebc5afedff86983cf2d99e0226477a4b67ba8b7b66b5b55074fee26c9f",
+   "sent_at": "2026-11-29T21:38:26Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#1 adjudicate (validators read the record + 3 evidence pages)",
+   "tx": "0x43641ce876e19714d84d2c6c78ddafacaaee5176597bc8ff6c27461eedac4301",
+   "sent_at": "2026-11-29T21:38:38Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#2 file_claims (door 0.5, oven 0.25, countertop 0.5 GEN)",
+   "tx": "0x4a51a04bf3852d1912e5906338a937717b0bdeb1d30e925b521bb42b7028a02e",
+   "sent_at": "2026-11-29T21:39:07Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "agree",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#2 answer_claims (accept door; dispute oven + countertop)",
+   "tx": "0x0a005a513e309d24dc8c50e033421f621a5191ae4d26a8f0ec58019742819bb4",
+   "sent_at": "2026-11-29T21:39:19Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#2 adjudicate (validators read the record + 3 evidence pages)",
+   "tx": "0xfdaae5a51e00b57eab3c52f2607a62952441be4d63719d023a0bc73de5396a5b",
+   "sent_at": "2026-11-29T21:39:30Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "disagree",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#2 appeal by tenant (10 % bond 0.075 GEN)",
+   "tx": "0xc305f844714b06841861565497c18a48824f6b5d0433f5e9ea5666fe8a6bd04f",
+   "sent_at": "2026-11-29T21:40:29Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "disagree",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#3 return_unclaimed (no claims filed in time, no AI)",
+   "tx": "0xfb692a2f7fe0aee60ded5aea80ad6ec0ff590bca48866ad9671d6aa768567d24",
+   "sent_at": "2026-11-29T21:41:34Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#1 settle (after the challenge window)",
+   "tx": "0xbed55eb18a477fe0a585c1a415eb85892025413ffdc10a546c6e1d7c3aa3b377",
+   "sent_at": "2026-11-29T21:41:45Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_ERROR",
+   "execution": "ERROR",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": "[EXPECTED] challenge window open until 2026-11-29T21:43:37Z",
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_ERROR",
+    "execution": "ERROR",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": "[EXPECTED] challenge window open until 2026-11-29T21:43:37Z"
+   }
+  },
+  {
+   "step": "#2 settle (right after the appeal ruling)",
+   "tx": "0x25cbb30d121fae1e85d273f37312a84baa47c3e33b8cbc218af2ea6b5851d6df",
+   "sent_at": "2026-11-29T21:41:58Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "withdraw (landlord)",
+   "tx": "0x423d6a554ee64737ae0af22445a82177a223b6e18b4c6f0c0a3b26cc13aaabea",
+   "sent_at": "2026-11-29T21:42:10Z",
+   "status": {
+    "state": "canceled"
+   },
+   "result": "NO_MAJORITY",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "canceled"
+    },
+    "result": "NO_MAJORITY",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [],
+    "error": null
+   }
+  },
+  {
+   "step": "withdraw (tenant2)",
+   "tx": "0x1ee91924ea92c6c01961056f23189ae9b784a58fb99f4ac60e9149a893538aa1",
+   "sent_at": "2026-11-29T21:48:43Z",
+   "latest": {
+    "status": {
+     "state": "canceled"
+    },
+    "result": "NO_MAJORITY",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [],
+    "error": null
+   }
+  },
+  {
+   "step": "#1 settle (retry, after the challenge window)",
+   "tx": "0x5ac3c6f01d5cfaaf2221b2a69419225888c15d056e44c8b5ee4ec3f1cf1c7a6a",
+   "sent_at": "2026-11-29T21:56:00Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#4 open_tenancy (2 GEN deposit, lease ended 2026-11-28)",
+   "tx": "0x14ac305b9ffefaea4e4131cb74995c92ddf404abf06b7691f141e36c352f832b",
+   "sent_at": "2026-11-29T21:56:10Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "#4 fund_deposit (tenant locks 2 GEN)",
+   "tx": "0xa42cf9fce5b211edcc7fc711e999d80014cf9eefd177bf581e14fa49f5850f88",
+   "sent_at": "2026-11-29T21:56:21Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_ERROR",
+   "execution": "ERROR",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": "[EXPECTED] only the tenant funds the deposit",
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_ERROR",
+    "execution": "ERROR",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": "[EXPECTED] only the tenant funds the deposit"
+   }
+  },
+  {
+   "step": "#4 file_claims (door 0.5, oven 0.25, countertop 0.5 GEN)",
+   "tx": "0x48ae220aca659c3dc8a58caf9fa4ed501f5dab02834621133d45fe45a65eb53f",
+   "sent_at": "2026-11-29T21:56:33Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_ERROR",
+   "execution": "ERROR",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": "[EXPECTED] only the landlord files claims",
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_ERROR",
+    "execution": "ERROR",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": "[EXPECTED] only the landlord files claims"
+   }
+  },
+  {
+   "step": "case4 (#5) fund_deposit (tenant locks 2 GEN)",
+   "tx": "0x65f15a7de46e1ee30caeba2207bb0c650069925ccb97527e46e01019ec700d87",
+   "sent_at": "2026-11-29T21:57:14Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "agree",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "case4 (#5) file_claims (door 0.5, oven 0.25, countertop 0.5 GEN)",
+   "tx": "0x5dd406c7fb2a8f9965f3c18c418764e416b3a75cd012777f181d8e75372c307b",
+   "sent_at": "2026-11-29T21:57:25Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "case4 (#5) answer_claims (accept door; dispute oven + countertop)",
+   "tx": "0x26064c254c378c0851a5f34f7e8b41a899d318e600003d8153736615861747b8",
+   "sent_at": "2026-11-29T21:57:36Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "agree",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "case4 (#5) adjudicate",
+   "tx": "0xf2a527f196e6e13147834226efe7b17ce7dd1ee0890bc3d45410e1c05ef281c0",
+   "sent_at": "2026-11-29T21:57:47Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "disagree",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "disagree",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "case4 (#5) appeal by landlord (oven; 10 % bond 0.075 GEN)",
+   "tx": "0xd423d648917400ee696f1fec256df54dc231c3187e381c8ce0bd9a383fc8ad65",
+   "sent_at": "2026-11-29T21:58:27Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "case4 (#5) settle (right after the appeal ruling)",
+   "tx": "0x97d7c72288f1171dc79cdad975ceca7b15ff0ca9227022d4c47c673da2b1ff71",
+   "sent_at": "2026-11-29T21:59:02Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "withdraw with message fees (landlord)",
+   "tx": "0x77fd0b7450bfd7876d9d9335c7d22fc1577abafa75c8fc6ae040965112341f25",
+   "sent_at": "2026-11-29T21:59:13Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "withdraw with message fees (tenant)",
+   "tx": "0x52ccb6fd089a8242765631033672e780aeaaf024c31531f7a8597122f555ed53",
+   "sent_at": "2026-11-29T21:59:26Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "agree",
+     "idle"
+    ],
+    "error": null
+   }
+  },
+  {
+   "step": "withdraw with message fees (tenant2)",
+   "tx": "0x34766773b5bd0ae1ce7f4080a2ed5286602219e6d4b1f4be730672156f45cad5",
+   "sent_at": "2026-11-29T21:59:38Z",
+   "status": {
+    "state": "decided",
+    "outcome": "accepted"
+   },
+   "result": "MAJORITY_AGREE",
+   "tx_result": "FINISHED_WITH_RETURN",
+   "execution": "SUCCESS",
+   "votes": [
+    "agree",
+    "agree",
+    "agree",
+    "idle",
+    "idle"
+   ],
+   "error": null,
+   "latest": {
+    "status": {
+     "state": "finalized",
+     "outcome": "accepted"
+    },
+    "result": "MAJORITY_AGREE",
+    "tx_result": "FINISHED_WITH_RETURN",
+    "execution": "SUCCESS",
+    "votes": [
+     "agree",
+     "agree",
+     "agree",
+     "idle",
+     "idle"
+    ],
+    "error": null
+   }
+  }
+ ],
+ "roles": {
+  "landlord": "0x38E07B257EfB9325CB68A16d9155ea455eA9CFb3",
+  "tenant": "0xA708864a524547DAd54f59B84f067698A987A8a7",
+  "tenant2": "0xD46b76887e97C2f75EE7E7707d38c8371dC5E865",
+  "tenant3": "0x117AC781Ba4B9eD90ee6fad8e3a2758D2d988778"
+ },
+ "funded_landlord": true,
+ "funded_tenant": true,
+ "funded_tenant2": true,
+ "funded_tenant3": true,
+ "explorer": "https://explorer-studio.genlayer.com/address/0x3a56fcD4F3cdD38073518aa11ad8E6A20b3d1f30",
+ "balance_before_withdraw_landlord": "1900000000000000000",
+ "balance_before_withdraw_tenant": "2750000000000000000",
+ "balance_before_withdraw_tenant2": "1500000000000000000",
+ "case4_id": 5,
+ "balance_before_withdraw_tenant3": "0",
+ "tenancies": {
+  "1": {
+   "answered_at": "2026-11-29T21:38:25Z",
+   "answers": [
+    {
+     "answer": "ACCEPT",
+     "note": "Moving dolly hit it on move-out day."
+    },
+    {
+     "answer": "DISPUTE",
+     "note": "I cleaned the oven on 2026-11-28; only light residue on the racks."
+    },
+    {
+     "answer": "DISPUTE",
+     "note": "Same scratch is in the signed move-in report."
+    }
+   ],
+   "appeal_bond": "0",
+   "appeal_statement": "",
+   "appellant": "",
+   "challenge_minutes": 5,
+   "claim_hours": 72,
+   "claimed_at": "2026-11-29T21:38:14Z",
+   "claims": [
+    {
+     "amount": "500000000000000000",
+     "item": "Bedroom door",
+     "reason": "Fist-sized hole through the lower door panel; replacement quote 0.5 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    },
+    {
+     "amount": "250000000000000000",
+     "item": "Oven cleaning",
+     "reason": "Grease on racks and door glass; professional cleaning invoice 0.25 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    },
+    {
+     "amount": "500000000000000000",
+     "item": "Kitchen countertop",
+     "reason": "4 cm scratch left of the sink; resurfacing quote 0.5 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    }
+   ],
+   "clauses": [
+    "Tenant pays for damage beyond normal wear and tear, at the reasonable cost of repair or replacement.",
+    "The unit must be returned as clean as at move-in; professional cleaning may be charged only if it is not.",
+    "Normal wear and tear, including faded paint and light scuffs, is not chargeable.",
+    "Defects recorded in the signed move-in report are not chargeable at move-out."
+   ],
+   "created_at": "2026-11-29T21:37:05Z",
+   "deadlines": {
+    "answers_close": "2026-11-29T22:38:14Z",
+    "claims_close": "2026-12-02T00:00:00Z",
+    "claims_open_from": "2026-11-29T00:00:00Z"
+   },
+   "deposit": "2000000000000000000",
+   "funded_at": "2026-11-29T21:37:17Z",
+   "id": 1,
+   "landlord": "0x38E07B257EfB9325CB68A16d9155ea455eA9CFb3",
+   "landlord_award": "500000000000000000",
+   "landlord_keeps_if_settled": "500000000000000000",
+   "lease_end": "2026-11-28",
+   "move_in_report": "Fresh white paint, new carpet, oven clean, 4 cm scratch on kitchen countertop left of the sink, small mirror chip.",
+   "move_in_url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-in.html",
+   "move_out_report": "Door hole, greasy oven, countertop scratch. Walls slightly faded behind the sofa (not charged).",
+   "reasons": [
+    {
+     "clause": 0,
+     "why": "accepted by the tenant"
+    },
+    {
+     "clause": 2,
+     "why": "Conflicting accounts of the oven's condition leave unclear whether professional cleaning was needed to restore its move-in cleanliness."
+    },
+    {
+     "clause": 0,
+     "why": "The same 4 cm countertop scratch was recorded at move-in and is therefore not chargeable."
+    }
+   ],
+   "response_hours": 1,
+   "rounds": 1,
+   "ruled_at": "2026-11-29T21:38:37Z",
+   "state": "SETTLED",
+   "tenant": "0xA708864a524547DAd54f59B84f067698A987A8a7",
+   "tenant_award": "1500000000000000000",
+   "tenant_url": "https://yoyoblair333-wq.github.io/depositcourt/case/tenant-response.html",
+   "title": "Unit 3, 88 Juniper Lane (demo case 1)",
+   "verdicts": [
+    "FULL",
+    "NONE",
+    "NONE"
+   ]
+  },
+  "2": {
+   "answered_at": "2026-11-29T21:39:17Z",
+   "answers": [
+    {
+     "answer": "ACCEPT",
+     "note": "Moving dolly hit it on move-out day."
+    },
+    {
+     "answer": "DISPUTE",
+     "note": "I cleaned the oven on 2026-11-28; only light residue on the racks."
+    },
+    {
+     "answer": "DISPUTE",
+     "note": "Same scratch is in the signed move-in report."
+    }
+   ],
+   "appeal_bond": "75000000000000000",
+   "appeal_statement": "The landlord's own move-out page lists the countertop scratch at the same 4 cm size and location as the signed move-in report (clause 4). For the oven, the landlord shows an invoice amount but no photo of residue beyond the racks; I cleaned it the day before move-out.",
+   "appellant": "tenant",
+   "challenge_minutes": 5,
+   "claim_hours": 72,
+   "claimed_at": "2026-11-29T21:39:06Z",
+   "claims": [
+    {
+     "amount": "500000000000000000",
+     "item": "Bedroom door",
+     "reason": "Fist-sized hole through the lower door panel; replacement quote 0.5 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    },
+    {
+     "amount": "250000000000000000",
+     "item": "Oven cleaning",
+     "reason": "Grease on racks and door glass; professional cleaning invoice 0.25 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    },
+    {
+     "amount": "500000000000000000",
+     "item": "Kitchen countertop",
+     "reason": "4 cm scratch left of the sink; resurfacing quote 0.5 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    }
+   ],
+   "clauses": [
+    "Tenant pays for damage beyond normal wear and tear, at the reasonable cost of repair or replacement.",
+    "The unit must be returned as clean as at move-in; professional cleaning may be charged only if it is not.",
+    "Normal wear and tear, including faded paint and light scuffs, is not chargeable.",
+    "Defects recorded in the signed move-in report are not chargeable at move-out."
+   ],
+   "created_at": "2026-11-29T21:37:29Z",
+   "deadlines": {
+    "answers_close": "2026-11-29T22:39:06Z",
+    "claims_close": "2026-12-02T00:00:00Z",
+    "claims_open_from": "2026-11-29T00:00:00Z"
+   },
+   "deposit": "2000000000000000000",
+   "funded_at": "2026-11-29T21:37:40Z",
+   "id": 2,
+   "landlord": "0x38E07B257EfB9325CB68A16d9155ea455eA9CFb3",
+   "landlord_award": "500000000000000000",
+   "landlord_keeps_if_settled": "500000000000000000",
+   "lease_end": "2026-11-28",
+   "move_in_report": "Fresh white paint, new carpet, oven clean, 4 cm scratch on kitchen countertop left of the sink, small mirror chip.",
+   "move_in_url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-in.html",
+   "move_out_report": "Door hole, greasy oven, countertop scratch. Walls slightly faded behind the sofa (not charged).",
+   "reasons": [
+    {
+     "clause": 0,
+     "why": "accepted by the tenant"
+    },
+    {
+     "clause": 2,
+     "why": "Conflicting evidence on whether oven met move-in cleanliness after tenant's cleaning."
+    },
+    {
+     "clause": 4,
+     "why": "The 4 cm scratch was already recorded in the signed move-in report."
+    }
+   ],
+   "response_hours": 1,
+   "rounds": 2,
+   "ruled_at": "2026-11-29T21:40:28Z",
+   "state": "SETTLED",
+   "tenant": "0xD46b76887e97C2f75EE7E7707d38c8371dC5E865",
+   "tenant_award": "1500000000000000000",
+   "tenant_url": "https://yoyoblair333-wq.github.io/depositcourt/case/tenant-response.html",
+   "title": "Unit 3, 88 Juniper Lane (demo case 2)",
+   "verdicts": [
+    "FULL",
+    "NONE",
+    "NONE"
+   ]
+  },
+  "3": {
+   "answered_at": "",
+   "answers": [],
+   "appeal_bond": "0",
+   "appeal_statement": "",
+   "appellant": "",
+   "challenge_minutes": 5,
+   "claim_hours": 1,
+   "claimed_at": "",
+   "claims": [],
+   "clauses": [
+    "Tenant pays for damage beyond normal wear and tear, at the reasonable cost of repair or replacement.",
+    "The unit must be returned as clean as at move-in; professional cleaning may be charged only if it is not.",
+    "Normal wear and tear, including faded paint and light scuffs, is not chargeable.",
+    "Defects recorded in the signed move-in report are not chargeable at move-out."
+   ],
+   "created_at": "2026-11-29T21:37:51Z",
+   "deadlines": {
+    "claims_close": "2026-11-21T01:00:00Z",
+    "claims_open_from": "2026-11-21T00:00:00Z"
+   },
+   "deposit": "2000000000000000000",
+   "funded_at": "2026-11-29T21:38:02Z",
+   "id": 3,
+   "landlord": "0x38E07B257EfB9325CB68A16d9155ea455eA9CFb3",
+   "landlord_award": "0",
+   "landlord_keeps_if_settled": "",
+   "lease_end": "2026-11-20",
+   "move_in_report": "Fresh white paint, new carpet, oven clean, 4 cm scratch on kitchen countertop left of the sink, small mirror chip.",
+   "move_in_url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-in.html",
+   "move_out_report": "",
+   "reasons": [],
+   "response_hours": 1,
+   "rounds": 0,
+   "ruled_at": "",
+   "state": "RETURNED",
+   "tenant": "0x117AC781Ba4B9eD90ee6fad8e3a2758D2d988778",
+   "tenant_award": "2000000000000000000",
+   "tenant_url": "",
+   "title": "Unit 3, 88 Juniper Lane (demo case 3)",
+   "verdicts": []
+  },
+  "4": {
+   "answered_at": "",
+   "answers": [],
+   "appeal_bond": "0",
+   "appeal_statement": "",
+   "appellant": "",
+   "challenge_minutes": 5,
+   "claim_hours": 72,
+   "claimed_at": "",
+   "claims": [],
+   "clauses": [
+    "Tenant pays for damage beyond normal wear and tear, at the reasonable cost of repair or replacement.",
+    "The unit must be returned as clean as at move-in; professional cleaning may be charged only if it is not.",
+    "Normal wear and tear, including faded paint and light scuffs, is not chargeable.",
+    "Defects recorded in the signed move-in report are not chargeable at move-out."
+   ],
+   "created_at": "2026-11-29T21:56:08Z",
+   "deadlines": {
+    "claims_close": "2026-12-02T00:00:00Z",
+    "claims_open_from": "2026-11-29T00:00:00Z"
+   },
+   "deposit": "2000000000000000000",
+   "funded_at": "2026-11-29T21:56:22Z",
+   "id": 4,
+   "landlord": "0xD3B6643eDA8A87cD300c7C84D2D6bd5e32ba43B3",
+   "landlord_award": "0",
+   "landlord_keeps_if_settled": "",
+   "lease_end": "2026-11-28",
+   "move_in_report": "Fresh paint, new carpet, oven clean, 4 cm scratch on kitchen countertop left of the sink.",
+   "move_in_url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-in.html",
+   "move_out_report": "",
+   "reasons": [],
+   "response_hours": 1,
+   "rounds": 0,
+   "ruled_at": "",
+   "state": "ACTIVE",
+   "tenant": "0xbC3dF927cc662A5BC3f0cD48e1cfDCFEf5D3a56F",
+   "tenant_award": "0",
+   "tenant_url": "",
+   "title": "My demo unit",
+   "verdicts": []
+  },
+  "5": {
+   "answered_at": "2026-11-29T21:57:35Z",
+   "answers": [
+    {
+     "answer": "ACCEPT",
+     "note": "Moving dolly hit it on move-out day."
+    },
+    {
+     "answer": "DISPUTE",
+     "note": "I cleaned the oven on 2026-11-28; only light residue on the racks."
+    },
+    {
+     "answer": "DISPUTE",
+     "note": "Same scratch is in the signed move-in report."
+    }
+   ],
+   "appeal_bond": "75000000000000000",
+   "appeal_statement": "On the oven only: the move-in report records the oven as clean and inspected. The tenant's own response admits light residue was left on the racks, so the unit was not returned as clean as at move-in (clause 2). I accept the countertop ruling.",
+   "appellant": "landlord",
+   "challenge_minutes": 5,
+   "claim_hours": 72,
+   "claimed_at": "2026-11-29T21:57:24Z",
+   "claims": [
+    {
+     "amount": "500000000000000000",
+     "item": "Bedroom door",
+     "reason": "Fist-sized hole through the lower door panel; replacement quote 0.5 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    },
+    {
+     "amount": "250000000000000000",
+     "item": "Oven cleaning",
+     "reason": "Grease on racks and door glass; professional cleaning invoice 0.25 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    },
+    {
+     "amount": "500000000000000000",
+     "item": "Kitchen countertop",
+     "reason": "4 cm scratch left of the sink; resurfacing quote 0.5 GEN",
+     "url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-out-landlord.html"
+    }
+   ],
+   "clauses": [
+    "Tenant pays for damage beyond normal wear and tear, at the reasonable cost of repair or replacement.",
+    "The unit must be returned as clean as at move-in; professional cleaning may be charged only if it is not.",
+    "Normal wear and tear, including faded paint and light scuffs, is not chargeable.",
+    "Defects recorded in the signed move-in report are not chargeable at move-out."
+   ],
+   "created_at": "2026-11-29T21:56:10Z",
+   "deadlines": {
+    "answers_close": "2026-11-29T22:57:24Z",
+    "claims_close": "2026-12-02T00:00:00Z",
+    "claims_open_from": "2026-11-29T00:00:00Z"
+   },
+   "deposit": "2000000000000000000",
+   "funded_at": "2026-11-29T21:57:13Z",
+   "id": 5,
+   "landlord": "0x38E07B257EfB9325CB68A16d9155ea455eA9CFb3",
+   "landlord_award": "750000000000000000",
+   "landlord_keeps_if_settled": "750000000000000000",
+   "lease_end": "2026-11-28",
+   "move_in_report": "Fresh white paint, new carpet, oven clean, 4 cm scratch on kitchen countertop left of the sink, small mirror chip.",
+   "move_in_url": "https://yoyoblair333-wq.github.io/depositcourt/case/move-in.html",
+   "move_out_report": "Door hole, greasy oven, countertop scratch. Walls slightly faded behind the sofa (not charged).",
+   "reasons": [
+    {
+     "clause": 0,
+     "why": "accepted by the tenant"
+    },
+    {
+     "clause": 2,
+     "why": "Move-in oven was clean, tenant admits residue remained, and the invoice supports the professional cleaning charge under clause 2."
+    },
+    {
+     "clause": 0,
+     "why": "The same 4 cm countertop scratch is recorded in the signed move-in report, so it is not chargeable."
+    }
+   ],
+   "response_hours": 1,
+   "rounds": 2,
+   "ruled_at": "2026-11-29T21:58:26Z",
+   "state": "SETTLED",
+   "tenant": "0xA708864a524547DAd54f59B84f067698A987A8a7",
+   "tenant_award": "1250000000000000000",
+   "tenant_url": "https://yoyoblair333-wq.github.io/depositcourt/case/tenant-response.html",
+   "title": "Unit 3, 88 Juniper Lane (demo case 4)",
+   "verdicts": [
+    "FULL",
+    "FULL",
+    "NONE"
+   ]
+  }
+ },
+ "stats": {
+  "admin": "none",
+  "appeal_bond_bp": 1000,
+  "held_wei": "2000000000000000000",
+  "schema": "depositcourt.v1",
+  "states": [
+   "AWAITING_DEPOSIT",
+   "ACTIVE",
+   "CLAIMED",
+   "ANSWERED",
+   "RULED",
+   "APPEALED",
+   "SETTLED",
+   "RETURNED"
+  ],
+  "tenancies": 5,
+  "verdicts": [
+   "FULL",
+   "HALF",
+   "NONE"
+  ]
+ },
+ "finished_at": "2026-11-29T22:00:18Z"
+}
