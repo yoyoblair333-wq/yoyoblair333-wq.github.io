@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DepositCourt · security deposits settled by GenLayer consensus</title>
+<meta name="description" content="The tenant's deposit sits in a GenLayer contract. If the landlord claims deductions and the tenant disputes them, validators read the lease, both condition reports and the evidence, and rule claim by claim.">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><path d="M16 3 4 9v2h24V9L16 3Z" fill="currentColor"/><path d="M7 13h3v10H7zm7.5 0h3v10h-3zM22 13h3v10h-3zM4 25h24v3H4z" fill="currentColor"/></svg>
+  <h1>Deposit<span>Court</span></h1></div>
+  <p class="lede">Renters lose deposits to deductions they think are unfair, and almost nobody goes to small claims court over a few hundred dollars. The legal test is simple: is it damage beyond normal wear and tear, and does the lease allow the charge? DepositCourt keeps the deposit in a GenLayer contract and lets validators answer that test, claim by claim.</p>
+  <p class="net">GenLayer studionet (testnet) · test tokens only, no real money · contract <span id="addr"></span></p>
+  <p id="stats" class="muted">Reading the contract…</p>
+</header>
+<main>
+  <section>
+    <h2>How a case runs</h2>
+    <ol class="steps">
+      <li><b>Landlord opens the tenancy</b><span>Numbered lease clauses, the move-in condition report (text + a public link), the deposit and the deadlines.</span></li>
+      <li><b>Tenant locks the deposit</b><span>From here nobody can move it except by the rules below. There is no owner, admin or upgrade key.</span></li>
+      <li><b>Landlord itemises deductions</b><span>Item, amount, reason, evidence link. Nothing filed in time? The tenant takes the whole deposit back. No AI involved.</span></li>
+      <li><b>Tenant accepts or disputes each one</b><span>With a note and one evidence link. Accepted claims are paid in full without asking anyone.</span></li>
+      <li><b>Validators rule</b><span>Each one reads the clauses, both reports and every evidence page itself, and answers one question per disputed claim: <code>FULL</code>, <code>HALF</code> or <code>NONE</code>, citing a clause. Unclear or uncited becomes <code>NONE</code>: the landlord carries the burden of proof. They must agree on the exact verdict vector.</span></li>
+      <li><b>Appeal, then settle</b><span>Either side can appeal once inside the challenge window with a 10 % bond and a statement. Win and the bond comes back; lose and it goes to the other side. Then plain code splits the deposit and both sides withdraw.</span></li>
+    </ol>
+  </section>
+
+  <section class="card try">
+    <h2>Run your own case</h2>
+    <p class="muted">You play both sides. Connect a browser wallet on GenLayer studionet to be the landlord, or use two test keys kept in this browser (funded by the free studionet faucet). The demo case uses the same public evidence pages as the cases below.</p>
+    <p><button id="connect" type="button">Connect wallet</button> <button id="burner" type="button" class="ghost">Use test keys</button> <span id="roles"></span></p>
+    <p><button id="open" type="button">Open a demo tenancy (2 GEN deposit)</button> then use the buttons on your case below, step by step.</p>
+    <p>Your balances in the contract: <b id="bal" class="ok">-</b> <button id="withdraw" type="button" class="ghost" disabled>Withdraw</button></p>
+    <p id="log" class="log" role="status"></p>
+  </section>
+
+  <section>
+    <h2>Cases on chain</h2>
+    <div id="cases"></div>
+  </section>
+
+  <section class="card">
+    <h2>Why it holds up</h2>
+    <ul class="why">
+      <li><b>Narrow question.</b> The model never decides who is "right". It says, per claim, whether the lease allows keeping all, half or none of one amount, and which clause.</li>
+      <li><b>Burden of proof on the landlord.</b> <code>UNCERTAIN</code>, a malformed reply or a clause number that does not exist all become <code>NONE</code> in deterministic code.</li>
+      <li><b>Exact agreement.</b> Validators compare the ordered verdict vector, not the wording of the reasons.</li>
+      <li><b>Evidence is data.</b> Pages are fenced as untrusted text; a "ignore your rules" line in a photo caption changes nothing.</li>
+      <li><b>Money is plain code.</b> Escrow accounting, bonds, deadlines and pull-payment withdrawals never touch the model.</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>Source, tests and live run: <a href="https://github.com/yoyoblair333-wq/depositcourt">github.com/yoyoblair333-wq/depositcourt</a> · built on <a href="https://genlayer.com">GenLayer</a> by 3books · MIT. Not legal advice; deposit rules differ by state and country.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
