@@ -2,3 +2,4 @@
 # https://github.com/yoyoblair333-wq/domainproof
 # The demo line was removed on purpose so that a recheck revokes the proof (see docs/LIVE_EVIDENCE.md).
 genlayer-domain-proof v1 domain=yoyoblair333-wq.github.io address=0x3bc22c2b1926e6ca7e1c491116564d5c647ee0e1 nonce=dac2136a6fc416e79b42e790
+genlayer-domain-proof v1 domain=yoyoblair333-wq.github.io address=0x8ca65898290b282602825126e4f28deac63a7a1a nonce=71dbf3598b088361022722b5
